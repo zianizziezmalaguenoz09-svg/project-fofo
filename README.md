@@ -13,6 +13,8 @@ This README is the main thing Graphify indexes from Markdown (the free plan read
 | `output/` | Final deliverable notes: scripts, `SHOTPLAN.md`, YouTube post texts (videos are not in git) |
 | `short-project/` | Short #1, **"The Skyscraper That Melted a Car"** (Walkie-Scorchie). `PLAN.md`, `UPGRADE.md` (v2 polish), `SCRIPT.md`, `src/scorch/*`; `src_v1_backup/` = v1 |
 | `whale-project/` | Short #2, **"The Day It Rained Whale"** (Oregon 1970 exploding whale). `PLAN.md`, `STYLE_REF.md`, `WORLD_API.md`, `CAST_API.md`, `SCRIPT.md`, `src/scorch/*` |
+| `rick-kit/` | Blender/Rick study & camera tools (`rick-match/study_camera/camera_measure.py`, `ricks-clips-study/tools/`, `cartoon-daily/`, `sfx_library/`) |
+| `claudeguy-study/` | **`@claudeguyo` 5-Short measured style reference**: `style_reference.py` (Graphify-indexed code spec + QA gates), `references/*.md` (`research.md`, `script_and_story.md`, `visual_and_characters.md`, `camera_and_editing.md`, `audio_and_sound.md`, `production_spec.md`), `tools/*.py`, `analysis/camera/summary.json` |
 
 ## Shorts made
 
@@ -30,6 +32,37 @@ This README is the main thing Graphify indexes from Markdown (the free plan read
 - **Originality**: story, characters and voice are always our own. The style reference videos are private study material: never upload, publish or name them.
 - **Workflow**: Opus plans, writes scripts and verifies quality; Sonnet subagents build (strict file ownership); Haiku handles small read-only checks. No drop in quality. Opus reviews contact sheets every round and sends numbered fixes back to the same agents.
 - Tell the user about big changes. Target: YouTube Shorts retention.
+
+## Style reference: @claudeguyo (5-short measured study)
+
+Complete telemetry and craft study of all 5 Shorts on `https://www.youtube.com/@claudeguyo` (`UCy5_SDPHOWrcTpxT2DF19mw`, study date **2026-12-13**, `9,320` subs, `9,582,771` views). Structured in Python at `claudeguy-study/style_reference.py` and documented in `claudeguy-study/references/`.
+
+### Measured dataset (`n = 5`, 100% of catalog)
+
+| # | ID | Title | Upload | Views | Likes | Dur (s) | Words | w/s | Cuts/min | Med shot | LUFS | Bright |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | `UtpVFebyEJs` | The Job Nobody Wants in France | 2026-11-10 | 44,953 | 1,045 | 57.66 | 206 | 3.57 | 31.26 | 1.60 s | -13.7 | 102.6 |
+| 2 | `TbDcHX-0XOU` | How He Got Rich Selling Water | 2026-11-13 | 81,693 | 2,416 | 87.07 | 340 | 3.90 | 31.72 | 1.80 s | -13.8 | 118.5 |
+| 3 | `00qEKkuZuZM` | Why Warships Were Painted Like Zebras | 2026-11-17 | 7,998,541 | 101,480 | 64.90 | 242 | 3.73 | 31.47 | 1.80 s | -13.9 | 135.1 |
+| 4 | `OzOoA-_VlWg` | Why Pirates Carried Cheese | 2026-11-27 | 735,866 | 5,278 | 74.47 | 260 | 3.49 | 20.96 | 2.10 s | -8.2 | 130.2 |
+| 5 | `rTxpJlk0HE8` | Why They Put Skis On a Plane | 2026-12-10 | 721,718 | 8,055 | 76.72 | 277 | 3.61 | 39.91 | 1.45 s | -13.8 | 146.8 |
+| **Med** | — | **All 5 Shorts** | — | **721,718** | **5,278** | **74.47** | **260** | **3.61** | **31.47** | **1.80 s** | **-13.8** | **130.2** |
+
+### Breakout pivot (`#3` 8.0M & `#4–#5` 720K+ vs `#1–#2` 45K–82K)
+
+- **Recurring adapted mascot**: starting in `#3`, one consistent hero wears a signature cap/badge and changes torso outfits per era/story (sailor, pirate, aviator).
+- **Bright Frame 0 exteriors**: `130.2–146.8/255` brightness vs `102.6` in `#1`, showing hero + massive hero prop mid-action at `0.00 s`.
+- **Title formula**: `4–7` words, Title Case, zero `?`/emoji — top 3 videos all use `"Why [Group/They] [Surprising Action]"`.
+- **Runtime sweet spot**: `60–66 s` (`225–275` words at `3.60–3.75 w/s`; `#3` = `64.90 s` / `242` words), zero dead air at `0.00 s`, end gap `0.25–0.50 s`, zero CTA.
+- **Dedicated 2D visual-analogy cutaway**: plain-sight everyday metaphor on `"You see,"` (e.g., zigzagging fly vs torpedo; high heels in sand vs snowshoes).
+
+### Craft targets & camera delta vs `rick-style-short`
+
+- **Script beats**: Cold-open physical hook (`"He [verb] [object]..."`) → instant peer/authority mockery → `"And/But it gets weirder."` escalation + setup detail → crisis/test → `"You see,"` + 2D analogy cutaway → mass scale payoff → callback punchline on opening mockery.
+- **Visuals & captions**: ~5 head-height white rounded-oval head with thick ink outline + directional cel face shading + 3D capsule torso tilt/turn + stick limbs + real ground shadows; `5–7` lit beats; legible in-world prop text + 1–2 2D diagrams; bold condensed italic uppercase white captions with black stroke + drop shadow at `70–75%` height (`1–2` words at a time).
+- **Camera & editing deltas vs Rick median**: framing changes **`31.47/min`** vs `24.41`, median shot **`1.80 s`** vs `2.10 s`, hard cuts **`43.3%`** vs `10.5%`, locked frames **`2.6%`** vs `9.8%`, `speed_med` `0.065 fw/s` (same), `speed_p90` **`0.847 fw/s`** vs `0.443`, `push` **`52.7%`** vs `44.3%`, `pull` `16.2%` vs `20.9%`.
+- **Audio & QA gates (`check_qa_gates`)**: target **`-13.8 LUFS`** (`-14.2` to `-13.5`), `LRA 2.6–3.1 LU` (`<= 3.2`), true peak `<= -1.5 dBTP` (avoid `#4`'s `-8.2 LUFS` clipping), `speech_start == 0.0`, `speech_end_gap` `0.20–0.55 s`, `wps` `3.50–3.85`, `changes_per_min` `28–40`, `smeared_frames < 0.05`.
+- **Originality rule**: Borrow `@claudeguyo`'s craft, pacing, mascot branding pattern, and 2D analogy cutaways only; never reuse his topics, scripts, characters, or footage.
 
 ## Pipeline (from SKILL.md)
 
@@ -74,3 +107,6 @@ This README is the main thing Graphify indexes from Markdown (the free plan read
 - Captions: `*/src/scorch/captions.tsx` + `words.json`
 - Post stack: `fx/post.ts`, `ink.ts`, `lensblur.ts`, `grade.ts`, `hero.ts`
 - Audio: `output/project/audio_template/*.py` (`timeline.py` `shot_at`, `mix.py` `write_cues`)
+- `@claudeguyo` style spec, telemetry & QA gates: `claudeguy-study/style_reference.py` (`CATALOG_METRICS`, `STORY_FORMULA`, `VISUAL_AND_MASCOT_SPEC`, `CAMERA_VS_RICK_DELTA`, `AUDIO_TARGETS`, `check_qa_gates`)
+- `@claudeguyo` telemetry & camera study scripts: `claudeguy-study/tools/measure_claudeguy.py`, `claudeguy-study/tools/camera_study.py`, `claudeguy-study/tools/make_boards.py`, `claudeguy-study/tools/build_graphify.py`
+- `@claudeguyo` full markdown reference docs: `claudeguy-study/references/` (`research.md`, `script_and_story.md`, `visual_and_characters.md`, `camera_and_editing.md`, `audio_and_sound.md`, `production_spec.md`)

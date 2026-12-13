@@ -1,0 +1,80 @@
+[
+ {
+  "out": "02_characters_and_faces.jpg",
+  "cols": 4,
+  "w": 360,
+  "h": 640,
+  "items": [
+   {"vid": "UtpVFebyEJs", "sec": 4, "label": "#1 UtpVFebyEJs @ 4s", "sub": "Boss: wide grin, moustache, pinstripe suit"},
+   {"vid": "UtpVFebyEJs", "sec": 34, "label": "#1 UtpVFebyEJs @ 34s", "sub": "Stressed employee: cyan tint, sweat, bags"},
+   {"vid": "TbDcHX-0XOU", "sec": 0, "label": "#2 TbDcHX-0XOU @ 0s", "sub": "Ice Fool: spiky hair, red scarf, strain"},
+   {"vid": "TbDcHX-0XOU", "sec": 3, "label": "#2 TbDcHX-0XOU @ 3s", "sub": "Supporting cast: top hats, varied faces"},
+   {"vid": "00qEKkuZuZM", "sec": 7, "label": "#3 00qEKkuZuZM @ 7s", "sub": "'C'-cap mascot debut + frowning Admiral"},
+   {"vid": "00qEKkuZuZM", "sec": 27, "label": "#3 00qEKkuZuZM @ 27s", "sub": "Sailor chorus line: varied beards, instruments"},
+   {"vid": "00qEKkuZuZM", "sec": 55, "label": "#3 00qEKkuZuZM @ 55s", "sub": "The King: crown, cloak, surprised eyes"},
+   {"vid": "00qEKkuZuZM", "sec": 62, "label": "#3 00qEKkuZuZM @ 62s", "sub": "Visual gag: sailor with red clown nose"},
+   {"vid": "OzOoA-_VlWg", "sec": 8, "label": "#4 OzOoA-_VlWg @ 8s", "sub": "Mascot in Luffy-homage vest + Pirate Captain"},
+   {"vid": "OzOoA-_VlWg", "sec": 16, "label": "#4 OzOoA-_VlWg @ 16s", "sub": "Slapstick dust-covered face & cobweb hat"},
+   {"vid": "rTxpJlk0HE8", "sec": 5, "label": "#5 rTxpJlk0HE8 @ 5s", "sub": "Commander: peaked cap, moustache, arms crossed"},
+   {"vid": "rTxpJlk0HE8", "sec": 52, "label": "#5 rTxpJlk0HE8 @ 52s", "sub": "Rival pilot: aviator goggles, mocking laugh"}
+  ]
+ },
+ {
+  "out": "03_worlds_and_lighting.jpg",
+  "cols": 4,
+  "w": 360,
+  "h": 640,
+  "items": [
+   {"vid": "UtpVFebyEJs", "sec": 6, "label": "#1 UtpVFebyEJs @ 6s", "sub": "Warm sunlit Paris office + Eiffel skyline"},
+   {"vid": "UtpVFebyEJs", "sec": 24, "label": "#1 UtpVFebyEJs @ 24s", "sub": "Rainy grey Paris street + wet reflections"},
+   {"vid": "UtpVFebyEJs", "sec": 32, "label": "#1 UtpVFebyEJs @ 32s", "sub": "Night Paris facade: single lit window"},
+   {"vid": "TbDcHX-0XOU", "sec": 13, "label": "#2 TbDcHX-0XOU @ 13s", "sub": "Bright tropical island market + palms"},
+   {"vid": "TbDcHX-0XOU", "sec": 36, "label": "#2 TbDcHX-0XOU @ 36s", "sub": "Rainy brick street + warm window glow"},
+   {"vid": "TbDcHX-0XOU", "sec": 67, "label": "#2 TbDcHX-0XOU @ 67s", "sub": "Dark ship hold lit by practical lantern"},
+   {"vid": "00qEKkuZuZM", "sec": 4, "label": "#3 00qEKkuZuZM @ 4s", "sub": "Moody Admiralty war room + map table"},
+   {"vid": "00qEKkuZuZM", "sec": 34, "label": "#3 00qEKkuZuZM @ 34s", "sub": "Open sea: zebra ship + periscope wake"},
+   {"vid": "00qEKkuZuZM", "sec": 37, "label": "#3 00qEKkuZuZM @ 37s", "sub": "Submarine interior: steel hull + warm bulbs"},
+   {"vid": "OzOoA-_VlWg", "sec": 30, "label": "#4 OzOoA-_VlWg @ 30s", "sub": "Stormy night deck: violet lightning + lanterns"},
+   {"vid": "rTxpJlk0HE8", "sec": 16, "label": "#5 rTxpJlk0HE8 @ 16s", "sub": "Snowy valley camp: distant warm sunset"},
+   {"vid": "rTxpJlk0HE8", "sec": 37, "label": "#5 rTxpJlk0HE8 @ 37s", "sub": "Aerial flight over snow-dusted pines"}
+  ]
+ },
+ {
+  "out": "04_captions_and_worldtext.jpg",
+  "cols": 4,
+  "w": 360,
+  "h": 640,
+  "items": [
+   {"vid": "UtpVFebyEJs", "sec": 0, "label": "#1 UtpVFebyEJs @ 0s", "sub": "World sign 'FIRE EMPLOYEE' + bold italic cap"},
+   {"vid": "UtpVFebyEJs", "sec": 14, "label": "#1 UtpVFebyEJs @ 14s", "sub": "2D phone UI insert: 'Payment received'"},
+   {"vid": "UtpVFebyEJs", "sec": 39, "label": "#1 UtpVFebyEJs @ 39s", "sub": "In-world document: 'PLACARDISATION'"},
+   {"vid": "TbDcHX-0XOU", "sec": 32, "label": "#2 TbDcHX-0XOU @ 32s", "sub": "Newspaper prop: 'DUMBEST IDEA EVER'"},
+   {"vid": "00qEKkuZuZM", "sec": 6, "label": "#3 00qEKkuZuZM @ 6s", "sub": "World scoreboard: 'SHIPS LOST THIS WEEK: 10'"},
+   {"vid": "00qEKkuZuZM", "sec": 39, "label": "#3 00qEKkuZuZM @ 39s", "sub": "Periscope circular mask POV"},
+   {"vid": "00qEKkuZuZM", "sec": 47, "label": "#3 00qEKkuZuZM @ 47s", "sub": "2D tactical map diagram (torpedo path)"},
+   {"vid": "00qEKkuZuZM", "sec": 50, "label": "#3 00qEKkuZuZM @ 50s", "sub": "Comic 'BOOM!' impact burst on map"},
+   {"vid": "00qEKkuZuZM", "sec": 51, "label": "#3 00qEKkuZuZM @ 51s", "sub": "Visual analogy cutaway: zigzagging fly"},
+   {"vid": "OzOoA-_VlWg", "sec": 65, "label": "#4 OzOoA-_VlWg @ 65s", "sub": "Mechanism cutaway: dried rock-hard cheese"},
+   {"vid": "rTxpJlk0HE8", "sec": 66, "label": "#5 rTxpJlk0HE8 @ 66s", "sub": "Visual analogy cutaway: high heels in sand"},
+   {"vid": "rTxpJlk0HE8", "sec": 68, "label": "#5 rTxpJlk0HE8 @ 68s", "sub": "Visual analogy cutaway: snowshoes on snow"}
+  ]
+ },
+ {
+  "out": "05_evolution_timeline.jpg",
+  "cols": 5,
+  "w": 360,
+  "h": 640,
+  "items": [
+   {"vid": "UtpVFebyEJs", "sec": 1, "label": "#1 Nov 10 (44.9K)", "sub": "Setup: spring-chair firing gag"},
+   {"vid": "TbDcHX-0XOU", "sec": 1, "label": "#2 Nov 13 (81.7K)", "sub": "Setup: sawing ice block in snow"},
+   {"vid": "00qEKkuZuZM", "sec": 2, "label": "#3 Nov 18 (7.99M)", "sub": "Setup: zebra warship + C-cap debut"},
+   {"vid": "OzOoA-_VlWg", "sec": 19, "label": "#4 Nov 28 (735.9K)", "sub": "Setup: loading cheese into cannons"},
+   {"vid": "rTxpJlk0HE8", "sec": 26, "label": "#5 Dec 10 (721.7K)", "sub": "Setup: twin biplanes snow takeoff"},
+   {"vid": "UtpVFebyEJs", "sec": 53, "label": "#1 Payoff @ 53s", "sub": "40,000 euro check close-up"},
+   {"vid": "TbDcHX-0XOU", "sec": 79, "label": "#2 Payoff @ 79s", "sub": "Pile of cash & gold wealth"},
+   {"vid": "00qEKkuZuZM", "sec": 60, "label": "#3 Payoff @ 60s", "sub": "Fleet of 4,000 dazzle-painted ships"},
+   {"vid": "OzOoA-_VlWg", "sec": 61, "label": "#4 Payoff @ 61s", "sub": "Broadside cheese blast at enemy"},
+   {"vid": "rTxpJlk0HE8", "sec": 75, "label": "#5 Payoff @ 75s", "sub": "Ski plane stops; wheel plane crashes"}
+  ]
+ }
+]
